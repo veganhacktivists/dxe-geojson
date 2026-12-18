@@ -1,6 +1,0 @@
-[phases.setup]
-nixpkgsArchive = 'fb122f52ed3bc13fb7dcfb217a437e19219a125e'
-nixpkgs = [
-  "nodejs_22",
-  "..."
-]
