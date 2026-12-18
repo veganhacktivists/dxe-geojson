@@ -1,0 +1,13 @@
+name: Docker
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the image and smoke test it
+        run: scripts/docker-smoke-test.sh
